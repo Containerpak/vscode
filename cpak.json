@@ -4,7 +4,7 @@
   "name": "Visual Studio Code",
   "description": "Code editing. Redefined.",
   "version": "1.137.0-1788902055",
-  "image": "ghcr.io/containerpak/vscode@sha256:30cb05b8edbbe2a2b58d9da78d5a7dc30d942faec761f604682b8f13cad18480",
+  "image": "ghcr.io/containerpak/vscode@sha256:67a5eab152a337111797a1dc5503deacb3dea14f1cb7d1ddfdfc414fc46ba344",
   "runtime_sources": [
     {
       "name": "code_1.137.0-1788902055_amd64.deb",
